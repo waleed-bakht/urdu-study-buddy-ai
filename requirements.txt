@@ -1,0 +1,13 @@
+streamlit>=1.40,<2
+scikit-learn>=1.5,<2
+pandas>=2.2,<3
+numpy>=1.26,<3
+joblib>=1.4,<2
+matplotlib>=3.9,<4
+PyMuPDF>=1.24,<2
+sentence-transformers>=3.3,<6
+faiss-cpu>=1.9,<2
+groq>=0.11,<2
+python-dotenv>=1.0,<2
+pytest>=8,<9
+

@@ -1,0 +1,17 @@
+{
+  "corpus_note": "Tiny hand-authored smoke-test corpus for workflow demonstration; expand and validate against course materials before reporting research conclusions.",
+  "documents": [
+    {"id": "algo", "text": "Binary search works on sorted data. It compares the target with the middle element and discards half of the remaining range after each comparison. Its time complexity is O(log n). بائنری سرچ ترتیب شدہ ڈیٹا میں تلاش کرتی ہے اور ہر مرحلے میں تلاش کی حد آدھی کر دیتی ہے۔"},
+    {"id": "db", "text": "A primary key uniquely identifies each row in a table. A foreign key references a key in another table and helps maintain referential integrity."},
+    {"id": "network", "text": "TCP establishes a connection with a three-way handshake: SYN, SYN-ACK, and ACK. UDP sends datagrams without establishing a connection."},
+    {"id": "os", "text": "A process is a program in execution with its own address space. Threads are execution paths within a process that share its resources."}
+  ],
+  "questions": [
+    {"query": "What is binary search time complexity?", "relevant_ids": ["algo"]},
+    {"query": "بائنری سرچ کی وقت کی پیچیدگی کیا ہے؟", "relevant_ids": ["algo"]},
+    {"query": "What is the purpose of a foreign key?", "relevant_ids": ["db"]},
+    {"query": "How does TCP establish a connection?", "relevant_ids": ["network"]},
+    {"query": "How are threads different from processes?", "relevant_ids": ["os"]},
+    {"query": "TCP ka handshake kaise hota hai?", "relevant_ids": ["network"]}
+  ]
+}

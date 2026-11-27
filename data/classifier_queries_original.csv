@@ -1,0 +1,73 @@
+text,label
+Explain divide and conquer simply,concept_explanation
+What is recursion and how does it work,concept_explanation
+Binary search ka concept samjhao,concept_explanation
+اسٹیک ڈیٹا اسٹرکچر کیسے کام کرتا ہے,concept_explanation
+Mujhe operating system ka concept asaan alfaaz mein samjha do,concept_explanation
+Explain the difference between a process and a thread,concept_explanation
+Database normalization ko example ke sath samjhayen,concept_explanation
+How does a neural network learn from examples,concept_explanation
+مائیکروپروسیسر میں رجسٹرز کا کام سمجھائیں,concept_explanation
+Explain time complexity using a simple example,concept_explanation
+Roman Urdu mein inheritance samjha do,concept_explanation
+What happens during the TCP three-way handshake,concept_explanation
+Define an algorithm,definition
+What does polymorphism mean,definition
+Queue ki definition kya hai,definition
+ڈیٹا بیس کیا ہوتا ہے,definition
+What is the meaning of machine learning,definition
+Hash table ka matlab batao,definition
+Define an operating system in one sentence,definition
+کمپائلر کی تعریف کیا ہے,definition
+What is a foreign key,definition
+Recursion kise kehte hain,definition
+Define bandwidth,definition
+What is a linked list,definition
+Summarize this chapter about networks,summarization
+Give me a short summary of the uploaded notes,summarization
+Is lecture ka khulasa bata dein,summarization
+اس باب کا خلاصہ لکھیں,summarization
+Summarise the key ideas in these pages,summarization
+In notes ko mukhtasar kar do,summarization
+Summarize the database design section,summarization
+ان لیکچر نوٹس کے اہم نکات بتائیں,summarization
+Give me the main points from the PDF,summarization
+Is topic ka short overview chahiye,summarization
+Summarize the chapter in five bullet points,summarization
+Notes ka concise summary bana do,summarization
+Create five MCQs about binary trees,mcq_generation
+Make multiple choice questions from this chapter,mcq_generation
+Is topic se quiz questions bana dein,mcq_generation
+اس لیکچر سے پانچ کثیر الانتخاب سوالات بنائیں,mcq_generation
+Generate a practice quiz on SQL joins,mcq_generation
+Roman Urdu mein MCQs bana do,mcq_generation
+Write questions with four answer options,mcq_generation
+Make a test from the uploaded networking notes,mcq_generation
+مجھے ڈیٹا سٹرکچر کے سوالات دیں,mcq_generation
+Create three multiple-choice questions and show answers,mcq_generation
+Quiz bana do recursion ke topic par,mcq_generation
+Prepare MCQs from page two,mcq_generation
+Make quick revision notes for this lesson,short_notes
+Give me concise notes on memory management,short_notes
+Is chapter ke short notes bana do,short_notes
+اس موضوع کے مختصر نوٹس تیار کریں,short_notes
+List the important formulas from the notes,short_notes
+Roman Urdu mein revision points likho,short_notes
+Create bullet-point notes about sorting,short_notes
+Exam ke liye important points nikaal dein,short_notes
+Give me key terms and one-line explanations,short_notes
+اس لیکچر کے اہم نکات لکھیں,short_notes
+Make a compact cheat sheet for SQL,short_notes
+Turn this section into easy revision bullets,short_notes
+Compare stack and queue,comparison
+What is the difference between TCP and UDP,comparison
+Recursion aur iteration ka muqabla karo,comparison
+اسٹیک اور کیو میں فرق بتائیں,comparison
+Compare supervised and unsupervised learning,comparison
+Primary key aur foreign key mein kya farq hai,comparison
+Differentiate between RAM and ROM,comparison
+Explain how HTTP differs from HTTPS,comparison
+ان دونوں الگورتھم کا موازنہ کریں,comparison
+Contrast breadth-first and depth-first search,comparison
+Compiler vs interpreter difference,comparison
+Compare array and linked list,comparison
